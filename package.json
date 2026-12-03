@@ -1,0 +1,27 @@
+{
+  "name": "fishing-port-settlement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "渔港码头卸鱼过磅到分账的结算系统（含第三方支付回调去重/乱序/冲正/对账演练）",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "reset": "tsx src/scripts/reset.ts",
+    "seed": "tsx src/scripts/seed.ts",
+    "api": "tsx src/scripts/serve-api.ts",
+    "mockpay": "tsx src/scripts/serve-mockpay.ts",
+    "drill": "tsx src/scripts/drill.ts",
+    "selftest": "tsx src/scripts/selftest.ts",
+    "test": "tsx src/scripts/drill.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
